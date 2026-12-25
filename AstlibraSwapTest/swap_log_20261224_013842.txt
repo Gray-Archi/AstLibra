@@ -1,0 +1,11 @@
+01:38:42.010  AstLibra swap test, version 1. This one changes items in the running game.
+01:38:42.015  Ready. The pretend server has sent 0 item(s). This save has received 0.
+01:38:42.015  RUNNING. Go open the chest. Press Ctrl+C or close this window to stop.
+01:39:05.302  CHECK    Chest: Magical Crystal
+01:39:05.304  TOOK     the chest's own item back: item 109 x1
+01:39:06.309  GAVE     item 1 of 1: Bread (you now have 1)
+01:39:43.023  ROLLBACK Chest: Magical Crystal is closed again (death or load)
+01:39:43.023  COUNTER  this save has now received 0
+01:39:44.033  GAVE     item 1 of 1: Bread (you now have 1)
+01:40:04.474  CHECK    Chest: Magical Crystal  (already sent before)
+01:40:04.474  TOOK     the chest's own item back: item 109 x1
