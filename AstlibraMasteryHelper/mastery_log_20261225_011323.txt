@@ -1,0 +1,9 @@
+01:13:23  AstLibra mastery helper, version 3. Use a throwaway save: this changes the running game.
+01:13:23  Numbers compared: 15. Backup copies found: 4 (at 4000 8000 12000 16000)
+01:13:39  Tree Branch: was 160, 160, 160, 160, 160
+01:13:41  Tree Branch: the change stuck. Equip it and defeat one enemy.
+01:14:41  GAVE Armor of the Righteous King
+01:14:42  Tree Branch: was 19996960, 19996960, 19996960, 19996960, 19996960
+01:14:42  Armor of the Righteous King: was 0, 0, 0, 0, 0
+01:14:44  Tree Branch: the change stuck. Equip it and defeat one enemy.
+01:14:44  Armor of the Righteous King: the change stuck. Equip it and defeat one enemy.
